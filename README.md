@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0530ad,50:0f62fe,100:8a3ffc&height=240&section=header&text=IBM%20AI%20Engineering&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Professional%20Certificate%20%C2%B7%20Notes%2C%20Code%20%26%20Projects&descAlignY=56&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0530ad,50:0f62fe,100:8a3ffc&height=240&section=header&text=IBM%20AI%20Engineering&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Professional%20Certificate%20%C2%B7%20Notes%2C%20Code%20and%20Projects&descAlignY=56&descSize=18" width="100%"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0F62FE&center=true&vCenter=true&width=780&lines=13+courses.+One+repo.+Zero+shortcuts.;Every+lecture+in+English+and+Arabic.;Linear+regression+today.+RAG+agents+tomorrow.;Projects+on+datasets+nobody+touches." alt="Typing SVG" /></a>
 
