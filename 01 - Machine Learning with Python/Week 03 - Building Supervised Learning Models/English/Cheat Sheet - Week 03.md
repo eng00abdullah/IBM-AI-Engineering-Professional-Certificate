@@ -58,8 +58,8 @@ $$
 
 ## Bias and variance
 
-- Bias: how on-target predictions are (systematic error, accuracy). Low bias = predictions centered on the truth.
-- Variance: how spread out predictions are across different training sets (precision). Low variance = predictions cluster tightly.
+- Bias: systematic error from wrong simplifying assumptions. Low bias = predictions centered on the truth.
+- Variance: how much the model changes when trained on different data. Low variance = predictions cluster tightly.
 - OLS fit bias 0.22; same model shifted down 4 units: bias 4.22.
 - As complexity rises: bias falls, variance rises. Sweet spot in the middle.
 - Low complexity: high bias, underfitting. High complexity: high variance, overfitting.

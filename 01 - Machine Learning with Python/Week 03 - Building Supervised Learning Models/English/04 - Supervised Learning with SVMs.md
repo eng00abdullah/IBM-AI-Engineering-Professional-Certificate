@@ -12,7 +12,7 @@ A support vector machine (SVM) is a supervised algorithm for classification and 
 Take a simple two-dimensional example with two classes, circles and triangles. Many lines could separate them, but SVM picks the one with the largest margin. The support vectors are the points closest to the hyperplane, and they matter:
 
 - Move a support vector and the hyperplane shifts.
-- Move any other point and nothing changes.
+- Move any other point and nothing changes — as long as it stays a non-support-vector point and the optimal solution does not change. Move it far enough to become a support vector, and the hyperplane can shift.
 
 The margin is what makes the classifier robust: a wide margin means new points have room to fall on the right side.
 
@@ -58,7 +58,7 @@ predictions = clf.predict(X_test)
 The video builds an SVM classifier on a dataset like handwritten digits and evaluates it with accuracy.
 
 > [!tip]- Hint
-> Only the support vectors decide where the hyperplane sits — most of the training data could be deleted and the model would stay exactly the same.
+> Only the support vectors decide where the hyperplane sits — most of the training data could be deleted and the model would stay exactly the same, as long as no other point becomes a support vector.
 
 ## Try it yourself
 

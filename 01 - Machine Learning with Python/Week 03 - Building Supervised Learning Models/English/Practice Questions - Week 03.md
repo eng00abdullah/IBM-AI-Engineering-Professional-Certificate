@@ -45,7 +45,7 @@ Answer each question first, then open the folded answer to check yourself.
 ## 9. What are support vectors, and what happens if you move one of them?
 
 > [!note]- Answer
-> Support vectors are the data points closest to the hyperplane. They define its position, so moving one shifts the hyperplane. Moving a non-support-vector point does nothing.
+> Support vectors are the data points closest to the hyperplane. They define its position, so moving one shifts the hyperplane. Moving a non-support-vector point does nothing, as long as it does not become a support vector and the optimal solution stays the same.
 
 ## 10. Data is arranged in concentric circles, one class inside and one outside. Why can a straight line not separate them, and what fixes it?
 
@@ -62,7 +62,7 @@ Answer each question first, then open the folded answer to check yourself.
 > [!note]- Answer
 > A large K smooths the decision boundary, lowering variance but raising bias, and it can underfit. Pick K with cross-validation, or use the rule of thumb K as the square root of the number of training samples.
 
-## 13. Bias is about being on-target (accuracy) and variance is about being spread out (precision). A model's predictions are tightly clustered but always 5 units below the true value. Is that high bias or high variance?
+## 13. Bias is systematic error from wrong simplifying assumptions, and variance is how much the model changes with different training data. A model's predictions are tightly clustered but always 5 units below the true value. Is that high bias or high variance?
 
 > [!note]- Answer
 > High bias. The predictions are consistent (low variance) but systematically off-target.

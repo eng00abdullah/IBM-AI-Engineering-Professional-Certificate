@@ -221,6 +221,19 @@ No. No transcripts, no quiz answers, no copied labs. The practice questions and 
 
 ---
 
+## Running the code
+
+Every week has a `weekXX_code.py` with the verified examples behind the notes, plus a `make_charts.py` that regenerates that week's charts. Install the dependencies once, then run any file:
+
+```bash
+pip install -r requirements.txt
+python "path/to/week01_code.py"
+```
+
+A GitHub Actions workflow runs every week code file on each push, so the numbers in the notes stay checked against code that actually runs.
+
+---
+
 ## Disclaimer
 
 These are personal study summaries written in my own words while taking the certificate. They are not affiliated with or endorsed by IBM or Coursera, and they contain no course transcripts or course materials. For the original program, see the [IBM AI Engineering Professional Certificate on Coursera](https://www.coursera.org/professional-certificates/ai-engineer).

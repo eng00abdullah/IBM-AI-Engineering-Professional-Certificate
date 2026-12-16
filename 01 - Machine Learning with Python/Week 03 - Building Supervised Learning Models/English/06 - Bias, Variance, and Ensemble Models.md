@@ -7,19 +7,19 @@ Video 6 of 6 (6 min) — Arabic version: [[06 - Bias, Variance, and Ensemble Mod
 
 Bias and variance are the two ways a model can be wrong, and they pull in opposite directions. Understanding them explains underfitting, overfitting, and why ensemble methods work.
 
-## Dartboards: bias is accuracy, variance is precision
+## Dartboards: bias and variance as accuracy and precision
 
 The video uses four dartboards. Think of each dart as a prediction from a model trained on a different sample of data.
 
-- Bias is how on-target the darts are: low bias means the darts land near the center, high bias means they land systematically off to one side. Bias is about accuracy.
-- Variance is how spread out the darts are: low variance means the darts cluster tightly together, high variance means they scatter widely. Variance is about precision.
+- Bias is how on-target the darts are: low bias means the darts land near the center, high bias means they land systematically off to one side. In model terms, bias is the systematic error that comes from wrong simplifying assumptions — like assuming a straight line when the real pattern curves.
+- Variance is how spread out the darts are: low variance means the darts cluster tightly together, high variance means they scatter widely. In model terms, variance is how much the model's predictions change when it is trained on a different sample of data.
 
 The four boards cover every combination: low bias with low variance is the goal (tight cluster on the bullseye), low bias with high variance is accurate on average but inconsistent, high bias with low variance is consistently wrong in the same direction, and high bias with high variance is wrong and inconsistent.
 
 ![](../Charts/chart-dartboard.png)
 
 > [!tip]- Hint
-> Keep the two words straight: bias = off-target (accuracy), variance = spread out (precision). A model can be precise but biased — hitting the same wrong spot every time.
+> The dartboard is just intuition: bias = systematic error from wrong simplifying assumptions, variance = how much the model changes with different training data. A model can be precise but biased — hitting the same wrong spot every time.
 
 ## Prediction bias, with numbers
 
